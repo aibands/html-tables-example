@@ -1,0 +1,212 @@
+* {
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: arial;
+    -webkit-font-smoothing: antialiased; 
+    -moz-osx-font-smoothing: auto;
+}
+
+.table-wrapper {
+    margin: 0px 400px 20px;
+    background-color: rgb(239, 238, 238);
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.table-wrapper h2 {
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 18px;
+    color: rgb(86, 86, 86);
+}
+
+.table-wrapper caption {
+    caption-side: bottom;
+    margin-top: 10px;
+    font-size: 14px;
+    font-style: italic;
+    color: black;
+}
+
+.table-wrapper table {
+    font-size: 16px;
+    width: 100%;
+    max-width: 100%;
+    white-space: nowrap;
+    border-collapse: separate;
+    border-spacing: 0px;
+    color: rgb(86, 86, 86);
+}
+
+.table-wrapper table thead tr:first-child th:first-child {
+    border-top-left-radius: 10px;
+}
+
+.table-wrapper table thead tr:last-child th:last-child {
+    border-top-right-radius: 10px;
+}
+
+.table-wrapper table tfoot tr:first-child th:first-child {
+    border-bottom-left-radius: 10px;
+}
+
+.table-wrapper table tfoot tr:last-child td:last-child {
+    border-bottom-right-radius: 10px;
+}
+
+.table-wrapper table td,.table-wrapper table th {
+    text-align: center;
+    padding: 16px
+}
+
+.table-wrapper table thead th {
+    color: #FFFFFF;
+    background-color: #076aff;
+    font-weight: 200;
+}
+
+.table-wrapper table tfoot th, .table-wrapper tbody th {
+    color: #076aff;
+    font-weight: 200;
+}
+
+.table-wrapper table th, .table-wrapper table tr,.table-wrapper table td {
+    border: solid 0.5px rgb(215, 214, 214);
+}
+
+.table-wrapper table tbody td,.table-wrapper tbody th,.table-wrapper tfoot td,.table-wrapper tfoot th {
+    background-color: white;
+}
+
+/* table2 */
+
+.table-wrapper2 {
+    margin: 0px 350px 20px;
+    border: solid 1px black;
+    padding: 20px;
+    margin-top: 10px;
+    color: black;
+}
+
+.table-wrapper2 h2 {
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.table-wrapper2 table tbody tfoot th {
+    color: black;
+}
+
+.table-wrapper2 caption {
+    caption-side: bottom;
+    margin-top: 15px;
+    font-size: 10px;
+    font-style: italic;
+    color: black;
+}
+
+.table-wrapper2 table {
+    font-size: 12px;
+    max-width: 100%;
+    white-space: nowrap;
+    border-collapse: separate;
+    border-spacing: 0px;
+}
+
+.table-wrapper2 table tbody th {
+    width: 300px;
+}
+
+.table-wrapper2 table tbody td {
+    width: 150px;
+}
+
+.table-wrapper2 table td,.table-wrapper2 table th {
+    text-align: center;
+    padding: 16px
+}
+
+.table-wrapper2 table thead th {
+    color: #000000;
+    background-color: #b6cdee;
+    font-weight: bold;
+}
+
+.table-wrapper2 tbody tr:nth-child(2), .table-wrapper2 tfoot tr {
+    background-color: #c6e2ff;
+}
+
+.table-wrapper2 tbody tr:nth-child(odd) {
+    background-color: #d2ebff;
+}
+
+.table-wrapper2 table th, .table-wrapper2 table tr,.table-wrapper2 table td {
+    border: solid 0.5px rgb(141, 169, 206);
+}
+
+.table-wrapper2 table tbody th, .table-wrapper2 table tfoot th {
+    text-align: left;
+}
+
+.table-wrapper2 table td:empty, .table-wrapper2 table th:empty { /* firstchild empty */
+    background: none;
+    border: none;
+}
+
+/* table 3 */
+
+.table-wrapper3 {
+    margin: 0px 200px 20px;
+    background-color: rgb(227, 104, 127);
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.table-wrapper3 h2 {
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 18px;
+    color: #FFFFFF;
+}
+
+.table-wrapper3 table {
+    font-size: 16px;
+    width: 100%;
+    max-width: 100%;
+    white-space: nowrap;
+    border-collapse: separate;
+    border-spacing: 0px;
+    color: #FFFFFF;
+}
+
+.table-wrapper3 table th, .table-wrapper3 table tr,.table-wrapper3 table td {
+    border: solid 1px rgb(228, 142, 142);
+}
+
+.table-wrapper3 table td,.table-wrapper3 table th {
+    text-align: center;
+    padding: 20px
+}
+
+.table-wrapper3 table thead th {
+    color: rgb(227, 104, 127);
+    background-color: #FFFFFF;
+}
+
+.table-wrapper3 img {
+    width: 150px;
+}
+
+.table-wrapper3 caption {
+    caption-side: bottom;
+    margin-top: 15px;
+    font-size: 12px;
+    font-style: italic;
+}

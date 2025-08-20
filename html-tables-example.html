@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./main.css">
+    <title>HTML Table Example</title>
+</head>
+<body>
+    <div class="table-wrapper">
+        <h2 id="tableHeading">Semester II Schedule</h2>
+        <table aria-labelledby="tableHeading" aria-label="Semester II Schedule">
+            <caption>Fig: Semester 2 Course Schedule</caption>
+            <thead>
+                <tr>
+                    <th id="course" scope="col">Course</th>
+                    <th id="time" scope="colgroup" colspan="2">Time</th>
+                    <th id="room" scope="col">Room</th>
+                    <th id="day" scope="col">Day</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th id="english" scope="rowgroup" rowspan="2" headers="course">English II</th>
+                    <td headers="time english">9:00</td>
+                    <td headers="time english">11:00</td>
+                    <td headers="room english">L2201</td>
+                    <td headers="day english">monday</td>
+                </tr>
+                <tr>
+                    <td headers="time english">9:00</td>
+                    <td headers="time english">11:00</td>
+                    <td headers="room english">L2201</td>
+                    <td headers="day english">Wednesday</td>
+                </tr>
+                <tr>
+                    <th id="geography" scope="row" headers="course">Geography</th>
+                    <td headers="time geography">11:00</td>
+                    <td headers="time geography">12:45</td>
+                    <td headers="Room geography">G107</td>
+                    <td headers="Day geography">Tuesday</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th id="biology" scope="row" headers="course">Biology</th>
+                    <td headers="time biology">9:00</td>
+                    <td headers="time biology">11:00</td>
+                    <td headers="Room biology">B302</td>
+                    <td headers="Day biology">Friday</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+    
+    <!-- Table2 -->
+    <div class="table-wrapper2">
+        <h2 id="tableHeading2">Product Comparison Chart</h2>
+        <table aria-labelledby="tableHeading" aria-label="Product Comparison Chart">
+            <caption>Fig: Comparison of the features between the products.</caption>
+            <thead>
+                <tr>
+                    <th id="space" scope="col"></th>
+                    <th id="productA" scope="col">Product A</th>
+                    <th id="productB" scope="col">Product B</th>
+                    <th id="productC" scope="col">Product C</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th id="Durability" scope="row" headers="#">Durability</th>
+                    <td headers="productA Durability">10/10</td>
+                    <td headers="productB Durability">5/10</td>
+                    <td headers="productC Durability">7/10</td>
+                </tr>
+                <tr>
+                    <th id="Design" scope="row" headers="#">Design</th>
+                    <td headers="productA Design">3/10</td>
+                    <td headers="productB Design">8/10</td>
+                    <td headers="productC Design">7/10</td>
+                </tr>
+                <tr>
+                    <th id="Usability" scope="row" headers="#">Usability</th>
+                    <td headers="productA Design">7/10</td>
+                    <td headers="productB Design">10/10</td>
+                    <td headers="productC Design">5/10</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th id="Price" scope="row" headers="#">Price</th>
+                    <td headers="productA Price">9/10</td>
+                    <td headers="productB Price">7/10</td>
+                    <td headers="productC Price">3/10</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+    <!-- table 3 -->
+     <div class="table-wrapper3">
+        <h2 id="tableHeading">My Top 3 Desserts in Vancouver</h2>
+        <table aria-labelledby="tableHeading" aria-label="My Top 3 Desserts in Vancouver">
+        <caption>Table: My Top 3 Desserts in Vancouver</caption>
+            <thead>
+                <tr>
+                    <th id="Name" scope="col">Name</th>
+                    <th id="Location" scope="col">Location</th>
+                    <th id="Price" scope="col">Price</th>
+                    <th id="Favortiemenu" scope="col">Example of Menu</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th id="Tina" scope="row" headers="Name">Tina dessert cake</th>
+                    <td headers="Location Tina">Kingsway</td>
+                    <td headers="Price Tina">$10-15</td>
+                    <td headers="Favortiemenu Tina"> <img src="./asset/img/tina.jpg" alt="Tina's dessert photo"></td>
+                </tr>
+                <tr>
+                    <th id="LeBelisseCafé" scope="row" headers="Name">Le Belisse Café</th>
+                    <td headers="Location LeBelisseCafé">Robson St.</td>
+                    <td headers="Price LeBelisseCafé">$10-20</td>
+                    <td headers="Favortiemenu LeBelisseCafé"> <img src="./asset/img/Le Belisse.jpg" alt="Le Belisse Café's dessert photo"></td>
+                </tr>
+                <tr>
+                    <th id="Tina" scope="row" headers="Name">Saint Germain Bakery</th>
+                    <td headers="Location Tina">Richmond, Metrotown</td>
+                    <td headers="Price Tina">$3-10</td>
+                    <td headers="Favortiemenu Tina"> <img src="./asset/img/saint-germain-bakery-menu.jpeg" alt="Saint Germain Bakery's dessert photo"></td>
+                </tr>
+            </tbody>
+        </table>
+     </div>
+</body>
+</html>
